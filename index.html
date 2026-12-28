@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#c4e2ff"><title>扣总今天还剩几格电？ · 扣总电量站</title><link rel="icon" href="./icon.svg"><link rel="stylesheet" href="./style.css"><script defer src="./app.js"></script></head><body>
+<div class="wall" aria-hidden="true"></div>
+<div id="kou-batt">
+  <svg width="0" height="0" aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="kb-logo" viewBox="0 0 56 44">
+        <path d="M8 21Q2 12 7 3Q9 2 10 6L20 15M48 21Q54 12 49 3Q47 2 46 6L36 15" fill="#b4bfff" stroke="#445be7" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M14 40C-2 40-2 18 12 18C15 3 38 3 42 17C58 16 59 40 43 40Z" fill="#506afa" stroke="#3d51ca" stroke-width="2.2"/>
+        <path d="m15 24 6 3-6 3m13 1h6" fill="none" stroke="white" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.2"/>
+        <path d="M40 23v5m-2-3h4" stroke="#ffdb64" stroke-linecap="round" stroke-width="2.5"/>
+        <path d="M20 15q4-4 10-4" stroke="white" stroke-opacity=".65" fill="none" stroke-width="2.3" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="kb-bolt" viewBox="0 0 24 24">
+        <path d="M13 2 4 14h7l-1 8 10-13h-7l2-7z" stroke-linejoin="round" stroke="currentColor" stroke-width="2" fill="currentColor"/>
+      </symbol>
+      <symbol id="kb-star" viewBox="0 0 30 30">
+        <path d="M13 4Q15-1 17 4L20 9 26 10Q31 11 27 15L23 19 24 25Q24 30 20 27L15 24 9 27Q5 29 6 24L7 19 3 15Q0 11 4 10L10 9Z" stroke="white" stroke-width="1.6" stroke-linejoin="round" fill="#ffda59"/>
+      </symbol>
+      <symbol id="kb-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M12 6v6l4 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="kb-heart" viewBox="0 0 30 28">
+        <path d="M14.8 25.4Q2 17 2 9.6C2 2 11-0.2 15 7C19-0.2 28 2 28 9.6Q28 17 14.8 25.4Z" fill="#ff97b6" stroke="#fff" stroke-width="2.3" stroke-linejoin="round"/>
+        <path d="M6 10q0-3 3-3" stroke="white" fill="none" stroke-linecap="round" stroke-width="2.2"/>
+      </symbol>
+      <symbol id="kb-tea" viewBox="0 0 30 30">
+        <path d="m16 9 3-7h6" fill="none" stroke="#495182" stroke-linecap="round" stroke-width="2.5"/>
+        <path d="M6 9h18l-2 16q0 3-3 3h-8q-3 0-3-3Z" fill="#ffe1a8" stroke="#485181" stroke-width="2"/>
+        <rect x="4" y="7" width="22" height="5" rx="2.5" fill="#fff" stroke="#485181" stroke-width="2"/>
+        <path d="M11 15h9" stroke="#fff" stroke-linecap="round" stroke-width="2"/>
+        <g fill="#534674"><circle cx="12" cy="23" r="1.8"/><circle cx="15" cy="19.5" r="1.7"/><circle cx="18.5" cy="23" r="1.9"/></g>
+      </symbol>
+      <symbol id="kb-stamp" viewBox="0 0 26 26">
+        <path d="M3 22h20M4 18v-3l6-3V9C5-1 21-1 16 9v3l6 3v3Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/>
+      </symbol>
+    <symbol id="kb-book" viewBox="0 0 24 24"><path d="M6 3h12a2 2 0 0 1 2 2v15H6q-3 0-3-3V6q0-3 3-3Z" fill="#aabfff" stroke="currentColor" stroke-width="1.7"/><path d="M20 16H6q-3 0-3 2t3 2h14Z" fill="#fff" stroke="currentColor" stroke-width="1.7"/><path d="M11 7c-3-4-7 1 0 5 7-4 3-9 0-5" fill="white"/></symbol></defs>
+  </svg>
+  <main>
+    <section id="home" aria-label="云朵电量站">
+      <div class="kb-stage">
+        <div class="kb-phone kb-sky" aria-label="扣总电量站">
+          <div class="kb-top">
+            <h1><button type="button" class="logo" aria-label="戳一戳云朵"><svg aria-hidden="true"><use href="#kb-logo"/></svg></button>扣总电量站</h1>
+            <button type="button" class="kb-info" aria-expanded="false" aria-controls="kb-sheet">额度说明 <span>?</span></button>
+          </div>
+          <div class="kb-scene">
+            <svg class="kb-swirls" viewBox="0 0 380 276" preserveAspectRatio="none" aria-hidden="true">
+              <g fill="none" stroke="white" stroke-width="1.8" stroke-dasharray="4 6" stroke-linecap="round" opacity=".94">
+                <path d="M-8 166C63 168 74 98 42 106S34 168 110 131"/>
+                <path d="M279 160C346 134 359 199 340 201S334 167 396 154"/>
+              </g>
+              <g fill="#fff" opacity=".65">
+                <path d="M-12 64Q18 60 19 80Q44 72 51 98H-12M321 138Q326 116 348 121Q358 95 396 99V138"/>
+                <circle cx="86" cy="66" r="4"/><circle cx="330" cy="77" r="3"/><circle cx="38" cy="185" r="5"/>
+              </g>
+              <g fill="white">
+                <path d="M51 37q1 11 10 12-9 2-10 13-2-11-10-13 8-1 10-12M348 42q1 13 11 14-10 2-11 14-2-12-11-14 9-1 11-14M307 151q1 8 8 10-7 1-8 9-2-8-8-9 6-2 8-10M82 152q1 9 8 10-7 1-8 10-1-9-8-10 7-1 8-10"/>
+              </g>
+              <path d="M-10 275V173Q20 148 52 194Q77 178 111 216L300 195Q317 164 350 176Q356 154 390 150V275" fill="white" opacity=".52"/>
+            </svg>
+            <svg class="bridge" viewBox="0 0 400 260" preserveAspectRatio="none" aria-hidden="true" hidden><path d="M-2 256V65h404v191h-38c-22-199-305-199-328 0Z" fill="#7e8ab4"/><path d="M26 256C55 44 346 44 373 256" fill="none" stroke="#b6c4e4" stroke-width="16" stroke-dasharray="38 3"/><path d="M-2 65h404" stroke="#536491" stroke-width="12"/><path d="M-2 83h404" stroke="#c3d4fb" stroke-width="4"/></svg><span class="kb-say" aria-live="polite">本龙看看还剩几格电…</span>
+            <svg class="kb-s1" aria-hidden="true"><use href="#kb-star"/></svg>
+            <svg class="kb-s2" aria-hidden="true"><use href="#kb-star"/></svg>
+            <button type="button" aria-label="摸摸扣总的龙角" class="kb-hero">
+              <span class="kb-pic"><img alt="" draggable="false"></span>
+            </button>
+            <svg class="kb-cloud" viewBox="0 0 380 72" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M-2 16Q32 0 58 35Q83 22 109 51Q135 40 160 58Q195 48 232 58Q257 42 279 50Q292 24 320 35Q326 10 348 12Q365-4 382 3V73H-2Z" fill="currentColor"/>
+            </svg>
+            <div class="kb-pop" aria-hidden="true"></div>
+            <button type="button" id="next-beat" hidden aria-label="下一幕">
+              <span aria-hidden="true"><i></i><i></i><i></i><b>›</b></span>
+            </button>
+          </div>
+          <div class="kb-readout">
+            <div class="kb-metric">
+              <div class="kb-capt"><svg aria-hidden="true"><use href="#kb-bolt"/></svg>本周共享额度剩余</div>
+              <strong class="kb-num" aria-live="polite">—</strong>
+            </div>
+            <div class="kb-track" role="meter" aria-label="周额度剩余" aria-valuemin="0" aria-valuemax="100"><div></div></div>
+            <div class="kb-meta"><div><svg aria-hidden="true"><use href="#kb-clock"/></svg><span class="kb-reset"></span></div><span class="kb-sync">读取中</span></div>
+            <div class="kb-actions">
+              <button type="button" class="kb-pat"><svg aria-hidden="true"><use href="#kb-heart"/></svg>摸摸龙角</button>
+              <button type="button" class="kb-boba"><svg aria-hidden="true"><use href="#kb-tea"/></svg>请喝奶茶</button>
+            </div>
+          </div>
+          <div class="kb-sheet" role="dialog" aria-label="额度说明" id="kb-sheet" hidden>
+            <div><h3>这一格电怎么算？</h3>
+              <p>这里看的是扣总本周 ChatGPT 和 Codex 的共享额度。不同任务用电量不同，没法换算成还能回几条消息。</p>
+              <p>摸龙角、喝奶茶和盖章都不消耗额度，也不影响扣总工作。</p>
+              <p><span id="sample-time"></span><br><span id="reset-time"></span></p>
+              <button class="kb-close" type="button">知道啦</button>
+            </div>
+          </div>
+        </div>
+        <button type="button" id="letter" hidden>✉　扣总递来一张请假条　›</button>
+        <div id="shelf"><button type="button" id="draw"><svg aria-hidden="true"><use href="#kb-star"/></svg>抽张表情</button><span></span><button type="button" id="album-open"><svg aria-hidden="true"><use href="#kb-book"/></svg>表情图鉴 <b id="count"></b></button></div>
+      </div>
+    </section>
+    <section id="leave" aria-label="董事会请假条" hidden>
+      <div class="kb-stage">
+        <div class="kb-phone kb-board" aria-label="扣总董事会的请假条">
+          <div class="kb-top">
+            <h2><svg aria-hidden="true"><use href="#kb-logo"/></svg>扣总董事会</h2>
+            <button type="button" class="back">‹ 回电量站</button>
+          </div>
+          <div class="kb-paper">
+            <span class="kb-tape"></span>
+            <div class="kb-slip">
+              <h3>扣总请假条</h3>
+              <div class="kb-stub">
+                <div class="kb-left">
+                  <span>本周共享额度剩余</span>
+                  <strong class="kb-num" aria-live="polite"></strong>
+                  <small class="kb-sync"></small>
+                </div>
+                <div class="kb-sticker"><span class="kb-pic"><img alt="" draggable="false"></span></div>
+              </div>
+              <div class="kb-line"><span>请假事由</span><b class="kb-reason" aria-live="polite"></b></div>
+              <div class="kb-line"><span>预计重置</span><b class="kb-reset"></b></div>
+              <div class="kb-seal" hidden><span>扣总董事会</span><strong>准了</strong><span>★ 股东专用 ★</span></div>
+            </div>
+            <div class="kb-tear"></div>
+            <div class="kb-audit">
+              <div class="kb-verdict" aria-live="polite">这张假条，股东批不批？</div>
+              <div class="kb-actions">
+                <button type="button" class="kb-deny">驳回</button>
+                <button type="button" class="kb-allow"><svg aria-hidden="true"><use href="#kb-stamp"/></svg><span>盖章准假</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="paper-note">股东留存联 · 盖章只在本页生效</p>
+      </div>
+    </section>
+  </main>
+</div>
+<dialog id="album"><header><h2>扣总的表情图鉴</h2><button type="button" aria-label="关闭图鉴" id="album-close">×</button></header><p id="collection"></p><div id="grid"></div><p id="tip"></p></dialog>
+</body>
+</html>
